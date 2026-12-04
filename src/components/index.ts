@@ -1,0 +1,10 @@
+export { default as Header } from './Header';
+export { default as Hero } from './Hero';
+export { default as Featured } from './Featured';
+export { default as About } from './About';
+export { default as Menu } from './Menu';
+export { default as TextDivider } from './TextDivider';
+export { default as Gallery } from './Gallery';
+export { default as Reviews } from './Reviews';
+export { default as CTA } from './CTA';
+export { default as Footer } from './Footer';
